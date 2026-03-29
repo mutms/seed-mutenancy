@@ -1,8 +1,8 @@
-# MuTMS Seed for Moodle 5.1
+# Multi-tenancy seed for Moodle 5.1
 
-A Composer project template to seed a new Moodle 5.1.x site with MuTMS plugins.
+A Composer project template to seed a new multi-tenant Moodle 5.1.x site.
 
-> **Note:** Multi-tenancy is not supported in this seed. For a multi-tenant setup, please refer to the [MuTMS documentation](https://docs.mutms.org).
+> **Note:** If you are not planning to use MuTMS multi-tenancy features then use normal [Seed](https://github.com/mutms/seed-mutenancy) instead.
 
 ## Requirements
 
@@ -15,7 +15,7 @@ A Composer project template to seed a new Moodle 5.1.x site with MuTMS plugins.
 
    ```bash
    cd /var/www
-   composer create-project mutms/seed mysite
+   composer create-project mutms/seed-mutenancy mysite
    cd mysite
    ```
 
@@ -87,7 +87,7 @@ After installation, the `/var/www/mysite/` directory will contain:
 | `data/` | Suggested location for Moodle data directory. |
 | `vendor/` | Composer dependencies. |
 
-The seed is hosted at [github.com/mutms/seed](https://github.com/mutms/seed). If you need to customise the project template, fork the repository, clone your fork to the server, and run `composer install` instead of `composer create-project`.
+The seed is hosted at [github.com/mutms/seed-mutenancy](https://github.com/mutms/seed-mutenancy). If you need to customise the project template, fork the repository, clone your fork to the server, and run `composer install` instead of `composer create-project`.
 
 ---
 
