@@ -2,7 +2,7 @@
 
 A Composer project template to seed a new multi-tenant Moodle 5.1.x site.
 
-> **Note:** If you are not planning to use MuTMS multi-tenancy features then use normal [Seed](https://github.com/mutms/seed-mutenancy) instead.
+> **Note:** If you are not planning to use MuTMS multi-tenancy features then use normal [Seed](https://github.com/mutms/seed) instead.
 
 ## Requirements
 
@@ -19,7 +19,7 @@ A Composer project template to seed a new multi-tenant Moodle 5.1.x site.
    cd mysite
    ```
 
-   Composer will install the latest stable Moodle 5.1.x release and all required plugins under `moodle/`.
+   Composer will install the latest MuTMS-patched Moodle 5.1.x release and all required plugins under `moodle/`.
 
 2. Add any MuTMS plugins you want:
 
